@@ -1,0 +1,240 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MAISON KUNDE | Discover Your Signature Scent</title>
+  <meta name="description" content="Discover your signature scent with MAISON KUNDE. Explore fragrances for men and women in Cameroon.">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8f6f1;
+      color: #24211d;
+    }
+
+    header {
+      padding: 24px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #f8f6f1;
+    }
+
+    .logo {
+      font-family: Georgia, serif;
+      font-size: 22px;
+      letter-spacing: 3px;
+      font-weight: bold;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #24211d;
+      margin-left: 20px;
+      font-size: 13px;
+    }
+
+    .hero {
+      min-height: 570px;
+      background: linear-gradient(90deg, rgba(20,16,13,.78), rgba(20,16,13,.12)),
+      url('https://images.unsplash.com/photo-1541643600914-78b084683601?w=1600');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      padding: 60px 8%;
+      color: white;
+    }
+
+    .hero-content {
+      max-width: 500px;
+    }
+
+    .hero p {
+      letter-spacing: 4px;
+      font-size: 11px;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-family: Georgia, serif;
+      font-size: clamp(42px, 7vw, 70px);
+      font-weight: normal;
+      line-height: 1.1;
+      margin-bottom: 22px;
+    }
+
+    .hero-content span {
+      display: block;
+      line-height: 1.8;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #d8c7aa;
+      color: #24211d;
+      padding: 15px 27px;
+      text-decoration: none;
+      font-size: 12px;
+      letter-spacing: 1px;
+    }
+
+    .section {
+      padding: 75px 7%;
+      text-align: center;
+    }
+
+    .section h2 {
+      font-family: Georgia, serif;
+      font-size: 34px;
+      font-weight: normal;
+      margin-bottom: 12px;
+    }
+
+    .section > p {
+      color: #777;
+      margin-bottom: 40px;
+    }
+
+    .categories {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .category {
+      min-height: 300px;
+      display: flex;
+      justify-content: center;
+      align-items: end;
+      padding: 25px;
+      color: white;
+      text-decoration: none;
+      font-family: Georgia, serif;
+      font-size: 30px;
+      background-size: cover;
+      background-position: center;
+    }
+
+    .men {
+      background-image: linear-gradient(transparent, #0009),
+      url('https://images.unsplash.com/photo-1594035910387-fea47794261f?w=900');
+    }
+
+    .women {
+      background-image: linear-gradient(transparent, #0009),
+      url('https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=900');
+    }
+
+    .about {
+      background: #eae4d9;
+      padding: 65px 10%;
+      text-align: center;
+    }
+
+    .about h2 {
+      font-family: Georgia, serif;
+      font-size: 32px;
+      font-weight: normal;
+      margin-bottom: 20px;
+    }
+
+    .about p {
+      max-width: 650px;
+      margin: auto;
+      line-height: 1.9;
+      color: #625b51;
+    }
+
+    footer {
+      background: #24211d;
+      color: white;
+      text-align: center;
+      padding: 35px 15px;
+      line-height: 2;
+      font-size: 12px;
+    }
+
+    @media(max-width: 600px) {
+      header {
+        padding: 20px 5%;
+      }
+
+      .logo {
+        font-size: 17px;
+      }
+
+      nav a {
+        margin-left: 9px;
+        font-size: 11px;
+      }
+
+      .hero {
+        min-height: 480px;
+      }
+
+      .categories {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">MAISON KUNDE</div>
+    <nav>
+      <a href="#home">HOME</a>
+      <a href="#collections">COLLECTIONS</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p>THE ART OF FRAGRANCE</p>
+      <h1>Discover Your Signature Scent.</h1>
+      <span>
+        Explore fragrances that express your personality,
+        elevate your presence and leave a lasting impression.
+      </span>
+      <a href="#collections" class="btn">EXPLORE COLLECTIONS</a>
+    </div>
+  </section>
+
+  <section class="section" id="collections">
+    <h2>Find Your Fragrance</h2>
+    <p>Distinctive scents for every personality.</p>
+
+    <div class="categories">
+      <a href="#contact" class="category men">For Him</a>
+      <a href="#contact" class="category women">For Her</a>
+    </div>
+  </section>
+
+  <section class="about">
+    <h2>More Than A Fragrance.</h2>
+    <p>
+      At MAISON KUNDE, we believe a fragrance is more
+      than just a scent. It is an expression of identity,
+      confidence and individuality. Find the fragrance
+      that tells your story.
+    </p>
+  </section>
+
+  <footer id="contact">
+    <h2>MAISON KUNDE</h2>
+    <p>Discover Your Signature Scent.</p>
+    <p>Serving fragrance lovers across Cameroon.</p>
+    <p>© 2026 MAISON KUNDE. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
